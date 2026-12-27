@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "Quantum Optimization for Reciprocal Structures"
+authors:
+  - family-names: Praphaphankul
+    given-names: Nitipong
+    affiliation: "Department of Architecture, Faculty of Architecture, Chulalongkorn University"
+repository-code: "https://github.com/cnnitipong/Quantum-Optimization-for-Reciprocal-Structure"
+license: MIT
+version: "2.0.0"
+date-released: "2026-12-26"
+preferred-citation:
+  type: unpublished
+  title: "When does annealing help in the discrete design of reciprocal frames?"
+  authors:
+    - family-names: Praphaphankul
+      given-names: Nitipong
+  year: 2026
+  notes: "Manuscript"
